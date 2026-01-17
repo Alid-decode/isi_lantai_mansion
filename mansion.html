@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALID MU - Mansion Uchiha Official</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --obsidian: #0a0a0c;
+            --gold: #d4af37;
+            --chakra-blue: #00e5ff;
+            --uchiha-red: #8b0000;
+        }
+
+        body {
+            background-color: var(--obsidian);
+            color: #e0e0e0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .cinzel { font-family: 'Cinzel', serif; }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: var(--gold);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.1);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #d4af37, #f9f295, #d4af37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 4rem 0;
+        }
+
+        .sidebar-nav {
+            scrollbar-width: thin;
+            scrollbar-color: var(--gold) transparent;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--obsidian); }
+        ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
+
+        .floating-button {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--gold);
+            color: black;
+            padding: 1rem;
+            border-radius: 50%;
+            cursor: pointer;
+            z-index: 100;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden border-b border-yellow-900/30">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1464802686167-b939a67e06a1?auto=format&fit=crop&q=80')] bg-cover bg-fixed opacity-20"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-black/60 to-black"></div>
+        
+        <div class="relative z-10 text-center px-4">
+            <h1 class="cinzel text-5xl md:text-8xl font-bold mb-4 gradient-text tracking-widest">ALID MU</h1>
+            <p class="text-xl md:text-2xl text-chakra-blue font-light tracking-[0.3em] uppercase">Mansion Uchiha - Puncak Peradaban Shinobi</p>
+            <div class="mt-8 flex justify-center gap-4">
+                <span class="px-4 py-1 border border-gold/50 rounded-full text-xs text-gold">100 LANTAI</span>
+                <span class="px-4 py-1 border border-gold/50 rounded-full text-xs text-gold">5 KM² DATAR</span>
+                <span class="px-4 py-1 border border-gold/50 rounded-full text-xs text-gold">GRAVITASI KOMPRESI</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-6 py-12 flex flex-col lg:flex-row gap-12">
+        
+        <!-- Sticky Navigation Sidebar -->
+        <aside class="lg:w-1/4">
+            <div class="sticky top-8 space-y-4">
+                <div class="glass-card p-6">
+                    <h3 class="cinzel text-gold text-lg mb-4 border-b border-gold/20 pb-2">Navigasi Sektor</h3>
+                    <nav class="space-y-2 text-sm sidebar-nav max-h-[70vh] overflow-y-auto pr-2">
+                        <a href="#lahan" class="block hover:text-gold transition-colors">STATUS LAHAN</a>
+                        <a href="#halaman" class="block hover:text-gold transition-colors">HALAMAN & GERBANG</a>
+                        <a href="#lobi" class="block hover:text-gold transition-colors">LANTAI 1: LOBI KOSMIK</a>
+                        <a href="#aula" class="block hover:text-gold transition-colors">LANTAI 2-5: AULA BANGSA</a>
+                        <a href="#kage" class="block hover:text-gold transition-colors">LANTAI 6-8: BALAI KAGE</a>
+                        <a href="#takdir" class="block hover:text-gold transition-colors">LANTAI 9-10: PENGADILAN TAKDIR</a>
+                        <a href="#militer" class="block hover:text-gold transition-colors">LANTAI 11-20: SEKTOR MILITER</a>
+                        <a href="#strategi" class="block hover:text-gold transition-colors">LANTAI 21-30: STRATEGI & OPERASI</a>
+                        <a href="#perpustakaan" class="block hover:text-gold transition-colors">LANTAI 31-40: PERPUSTAKAAN ABADI</a>
+                        <a href="#pemerintahan" class="block hover:text-gold transition-colors">LANTAI 41-50: PEMERINTAHAN</a>
+                        <a href="#medis" class="block hover:text-gold transition-colors">LANTAI 51-60: MEDIS & ALKIMIA</a>
+                        <a href="#riset" class="block hover:text-gold transition-colors">LANTAI 61-70: RISET & FARMASI</a>
+                        <a href="#logistik" class="block hover:text-gold transition-colors">LANTAI 71-80: LOGISTIK & HUNIAN ELITE</a>
+                        <a href="#fasilitas" class="block hover:text-gold transition-colors">LANTAI 81-90: FASILITAS BINTANG 100</a>
+                        <a href="#heroes" class="block hover:text-gold transition-colors">LANTAI 91-94: HEROES' SANCTUARY</a>
+                        <a href="#rebirth" class="block hover:text-gold transition-colors">LANTAI 95: HALL OF REBIRTH</a>
+                        <a href="#legends" class="block hover:text-gold transition-colors">LANTAI 96-98: THE LEGEND SUITES</a>
+                        <a href="#royal" class="block hover:text-gold transition-colors">LANTAI 99: ROYAL FAMILY CORE</a>
+                        <a href="#penthouse" class="block hover:text-gold transition-colors">LANTAI 100: SOVEREIGN PENTHOUSE</a>
+                    </nav>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="lg:w-3/4 space-y-16">
+            
+            <!-- STATUS LAHAN -->
+            <section id="lahan" class="glass-card p-8">
+                <h2 class="cinzel text-3xl text-gold mb-6 border-b border-gold/30 pb-2">STATUS LAHAN</h2>
+                <div class="space-y-4 text-lg leading-relaxed">
+                    <p><strong class="text-gold">Area:</strong> 5 Kilometer Persegi (Datar Sempurna).</p>
+                    <p><strong class="text-gold">Kepadatan Tanah:</strong> Super-Kompresi Gravitasi (Sanggup menahan beban Megastruktur).</p>
+                    <p><strong class="text-gold">Kondisi Alid:</strong> Sedikit lelah, namun puas. Luka jahitan tetap stabil berkat chakra.</p>
+                </div>
+            </section>
+
+            <!-- HALAMAN -->
+            <section id="halaman" class="space-y-8">
+                <h2 class="cinzel text-3xl text-gold text-center">HALAMAN & EKSTERIOR</h2>
+                
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-bold text-gold mb-4">1. Pagar & Gerbang Luar: Benteng Kosmik</h3>
+                    <p class="mb-4"><strong>Keindahan & Kemegahan:</strong> Pagar ini bukan sekadar pembatas. Tinggi pualam hitam kosmiknya mencapai 10 meter, memberikan kesan bahwa di baliknya terdapat dunia yang berbeda. Tekstur pualamnya memiliki bintik-bintik putih yang berkilau seperti galaksi sungguhan saat tertimpa cahaya bulan.</p>
+                    <p class="mb-4"><strong>Kecantikan Detail:</strong> Di sela-sela ukiran lambang 5 negara, terdapat sela-sela emas yang dialiri chakra biru tipis. Ukiran lambang Uchiha, Konoha, dan Senju di puncak gerbang dibuat dengan teknik 3D, sehingga tampak timbul dan hidup.</p>
+                    <p><strong>Kecanggihan:</strong> Tulisan ALID MU(MANSION UCHIHA) yang mengambang bukan sekadar hiasan. Tulisan itu adalah Sentinels of Gravity. Jika ada proyektil (kunai atau jutsu) yang mencoba melewati gerbang tanpa izin, tulisan emas itu akan berputar cepat dan menciptakan perisai gravitasi yang menghancurkan serangan tersebut menjadi debu.</p>
+                </div>
+
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-bold text-gold mb-4">2. Lorong Masuk: Jalan Para Raja</h3>
+                    <p class="mb-4"><strong>Keistimewaan Estetik:</strong> Dari gerbang menuju halaman utama, terdapat lorong terbuka yang lantainya terbuat dari kaca transparan setebal 1 meter. Di bawah kaca tersebut, mengalir air sungai yang dijahit dari pegunungan, lengkap dengan ikan-ikan langka berwana perak yang bercahaya.</p>
+                    <p><strong>Kemewahan:</strong> Setiap 5 meter, berdiri pilar-pilar granit yang dilapisi sutra anti-api berwarna merah marun, melambangkan kehormatan klan Uchiha.</p>
+                </div>
+
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-bold text-gold mb-4">3. Halaman Utama: Oase Masa Depan</h3>
+                    <p class="mb-4"><strong>Keindahan Vegetasi:</strong> Pohon-pohon perak pemberian Naruto (via Mokuton yang dimodifikasi Alid) kini mulai berguguran. Daunnya yang jatuh tidak menjadi sampah, melainkan hancur menjadi partikel cahaya yang mengharumkan udara dengan aroma cendana.</p>
+                    <p class="mb-4"><strong>Kecanggihan Sensorik:</strong> Lantai marmer putih gading yang diinjak rombongan terasa sangat hangat. Ini karena sistem pemanas chakra bawah tanah yang menjaga suhu halaman tetap 24°C, tidak peduli seberapa dingin malam di Konoha.</p>
+                    <p><strong>Kemegahan Air Mancur:</strong> Air mancur pusat kini menampilkan pertunjukan "Air Menari". Airnya membentuk siluet naga dan burung phoenix yang bertarung di udara tanpa setetes pun air jatuh ke lantai. Ini adalah manipulasi hidrokinesis tingkat tinggi yang diprogram ke dalam kristal air mancur.</p>
+                </div>
+
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-bold text-gold mb-4">4. Area Santai (The Royal Gazebo)</h3>
+                    <p class="mb-4"><strong>Kecantikan Estetik:</strong> Di sudut halaman, terdapat gazebo yang seolah-olah terbuat dari anyaman cahaya. Di sana, terdapat meja panjang dari kayu jati purba yang permukaannya halus seperti kulit bayi.</p>
+                    <p><strong>Kecanggihan Pelayanan:</strong> Di setiap sudut gazebo, terdapat boneka mekanik kecil buatan Alid yang siap menyajikan teh atau ocha panas secara otomatis begitu merasakan suhu tubuh manusia mendekat.</p>
+                </div>
+            </section>
+
+            <div class="section-divider"></div>
+
+            <!-- MANSION STRUCTURE -->
+            <section class="space-y-12">
+                <div class="text-center">
+                    <h2 class="cinzel text-4xl text-gold mb-4 uppercase">Pondasi Gedung Mansion 100 Lantai</h2>
+                    <p class="text-gray-400 italic">Secara visual, bangunan ini adalah puncak Keindahan, Kemewahan, dan Keestetikan. Dinding luarnya terbuat dari kaca kristal hitam yang memantulkan langit pagi, diselingi dengan pilar-pilar emas yang menjulang vertikal.</p>
+                </div>
+
+                <!-- LOBI -->
+                <div id="lobi" class="glass-card p-8">
+                    <h3 class="text-2xl font-bold text-chakra-blue mb-4">LANTAI 1 — LOBI KOSMIK (THE ASTRAL GATEWAY)</h3>
+                    <p class="mb-4"><strong>Material & Estetika:</strong> Dindingnya terbuat dari Obsidian Putih yang dijahit dengan serat meteorit. Langit-langit setinggi 300 meter ini bukan sekadar atap, melainkan lapisan kristal sensorik yang memproyeksikan galaksi secara real-time.</p>
+                    <p class="mb-4"><strong>Isi & Furnitur:</strong> Di tengah lobi terdapat Air Terjun Gravitasi. Airnya mengalir dari atas ke bawah, lalu melayang kembali ke atas tanpa mesin, menciptakan tirai embun yang beraroma terapi.</p>
+                    <p><strong>Kecanggihan:</strong> Meja resepsionis adalah satu blok Berlian Hitam utuh yang dipahat dengan laser chakra. Tidak ada kursi kayu; semua kursi di sini adalah Kursi Levitasi yang menyesuaikan dengan berat badan penggunanya.</p>
+                </div>
+
+                <!-- AULA BANGSA -->
+                <div id="aula" class="glass-card p-8 border-l-4 border-gold">
+                    <h3 class="text-2xl font-bold text-gold mb-4">LANTAI 2–5 — AULA BANGSA (THE GLOBAL PAVILION)</h3>
+                    <p class="mb-4"><strong>Kemewahan Material:</strong> Setiap lantai memiliki tema negara. Lantai 2 (Konoha) menggunakan kayu jati purba yang dilapisi Emas 24 Karat. Lantai 4 (Kumo) didominasi oleh perak dan kristal petir yang berpendar.</p>
+                    <p class="mb-4"><strong>Kecantikan Furnitur:</strong> Sofa-sofanya dilapisi kulit hewan anomali yang sangat lembut namun anti-senjata tajam. Di setiap sudut terdapat Hologram Sejarah Dunia yang menceritakan jasa Alid, Naruto, dan Sasuke dalam perang.</p>
+                    <p><strong>Estetika:</strong> Taman indoor dengan pohon-pohon mini yang daunnya terbuat dari zamrud asli, hasil modifikasi Mokuton yang disatukan dengan alkimia logam.</p>
+                </div>
+
+                <!-- BALAI KAGE -->
+                <div id="kage" class="glass-card p-8">
+                    <h3 class="text-2xl font-bold text-gray-300 mb-4">LANTAI 6–8 — BALAI KAGE & DAIMYO (THE SOVEREIGN HALLS)</h3>
+                    <p class="mb-4"><strong>Kemegahan:</strong> Lantai ini didesain untuk membuat siapa pun yang masuk merasa "kecil". Pilar-pilar penyangganya setebal 5 meter, terbuat dari Granit Hitam Bintang yang sangat mengkilap.</p>
+                    <p class="mb-4"><strong>Isi & Teknologi:</strong> Meja rapatnya adalah Hologram Padat. Data intelijen ekonomi dunia mengalir di permukaan meja seperti air. Kursi para Kage terbuat dari batu giok dingin yang bisa menstabilkan emosi (agar mereka tidak marah saat ditagih hutang).</p>
+                    <p><strong>Kecanggihan:</strong> Ruangan ini dilengkapi dengan Seal-Nullifier. Begitu Kage masuk, semua Ninjutsu mereka terkunci secara otomatis oleh sistem AI, kecuali atas izin Alid.</p>
+                </div>
+
+                <!-- TAKDIR -->
+                <div id="takdir" class="glass-card p-8 bg-red-950/10">
+                    <h3 class="text-2xl font-bold text-uchiha-red mb-4">LANTAI 9–10 — RUANG PENGADILAN TAKDIR (THE THRONE OF FATE)</h3>
+                    <p class="mb-4"><strong>Keindahan Mistis:</strong> Ruangan ini gelap namun indah. Cahaya hanya berasal dari Kintsugi Emas (retakan emas) yang mengalir di sepanjang lantai obsidian hitam.</p>
+                    <p class="mb-4"><strong>Singgasana (The Final Seat):</strong> Terbuat dari Inti Meteorit yang sangat padat. Singgasana ini melayang setinggi 2 meter dari lantai. Di belakangnya terdapat roda chakra raksasa yang berputar pelan, melambangkan roda takdir yang kini dipegang Alid.</p>
+                    <p><strong>Kecanggihan Mutlak:</strong> Di lantai 10, gravitasi bisa dimanipulasi secara individual. Jika Alid tidak menyukai seseorang, ia bisa membuat orang tersebut merasa berat badannya menjadi 10 ton hanya dengan satu pikiran melalui Chip AI.</p>
+                </div>
+
+                <!-- MILITER -->
+                <div id="militer" class="space-y-4">
+                    <h3 class="cinzel text-2xl text-gold border-l-4 border-gold pl-4 uppercase">STUDY TOUR SEKTOR MILITER (LANTAI 11–20)</h3>
+                    <div class="glass-card p-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-gold font-bold mb-2">1. Material & Struktur</h4>
+                            <p class="text-sm">Dinding terbuat dari Paduan Titanium Anomali yang dijahit dengan Kristal Obsidian. Permukaannya halus seperti cermin namun mampu meredam ledakan Bijuudama.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-gold font-bold mb-2">2. Pod Istirahat ANBU</h4>
+                            <p class="text-sm">Kapsul Meditasi Levitasi dari serat karbon hitam dengan pelapis beludru sutra anti-bakteri dan aromaterapi cendana.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-gold font-bold mb-2">3. Gudang Senjata Dewa</h4>
+                            <p class="text-sm">Rak melayang menggunakan magnetisme gravitasi. Simulasi perang (Lantai 14-17) menggunakan visual Taman Sakura Abadi.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-gold font-bold mb-2">4. Keamanan Biometric</h4>
+                            <p class="text-sm">Pintu molekuler yang hanya terurai jika mengenali tanda jahitan chakra khusus Alid atau keluarga Uchiha.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STRATEGI -->
+                <div id="strategi" class="space-y-4">
+                    <h3 class="cinzel text-2xl text-chakra-blue border-l-4 border-chakra-blue pl-4 uppercase">SEKTOR STRATEGI & OPERASI (LANTAI 21–30)</h3>
+                    <div class="glass-card p-8 space-y-4">
+                        <p><strong>Material (The Celestial Walls):</strong> Dinding Paduan Berlian Sintetis dan Emas Putih dengan tekstur riak air bergerak. Lantai Kaca Kristal Cair (Liquid Crystal).</p>
+                        <p><strong>Mata Dunia (Lantai 28–30):</strong> Langit-langit lensa cembung Kristal Safir. Hologram 5D super akurat untuk pengawasan global.</p>
+                        <p><strong>Server Akasik (Lantai 25–27):</strong> Tabung-Tabung Kristal vertikal berisi cairan chakra ungu untuk penyimpanan data dunia.</p>
+                    </div>
+                </div>
+
+                <!-- PERPUSTAKAAN -->
+                <div id="perpustakaan" class="space-y-4">
+                    <h3 class="cinzel text-2xl text-amber-500 border-l-4 border-amber-500 pl-4 uppercase">PERPUSTAKAAN ABADI (LANTAI 31–40)</h3>
+                    <div class="glass-card p-8 space-y-4">
+                        <p><strong>Material:</strong> Kayu Pohon Dewa (Shinju) yang dimurnikan, dilapisi Kristal Safir Transparan. Lantai Marmer Hitam Galaksi.</p>
+                        <p><strong>Isi (The Living Archives):</strong> Kitab Otsutsuki (Lantai 31-34) dalam Tabung Vakum Gravitasi. Arsip Dosa (Lantai 35-37) dilindungi pemindaian Retina Rinnegan.</p>
+                        <p><strong>Aesthetic:</strong> Partikel cahaya Mikro-Sensor AI yang menjaga kelembapan dengan aroma Buku Tua dan Gaharu.</p>
+                    </div>
+                </div>
+
+                <!-- PEMERINTAHAN -->
+                <div id="pemerintahan" class="space-y-4">
+                    <h3 class="cinzel text-2xl text-red-500 border-l-4 border-red-500 pl-4 uppercase">SEKTOR PEMERINTAHAN (LANTAI 41–50)</h3>
+                    <div class="glass-card p-8 space-y-4">
+                        <p><strong>Ruang Rapat Global:</strong> Langit-langit 50 meter dengan pilar Kuarsa Putih. Meja Inti Meteorit Transparan dengan fitur <em>Field of Truth</em> (AI pendeteksi kebohongan).</p>
+                        <p><strong>Replika Gedung Hokage:</strong> Lantai 45. Menggunakan Keramik Baja dan Pewarna Organik Abadi. Kantor Hokage futuristik dengan akses rahasia.</p>
+                        <p><strong>Lounge & Onsen:</strong> Lantai 46-50. Permadani Bulu Hewan Anomali, kolam air hangat gravitasi, dan Bar Sake Marmer Hitam dengan pemandangan 360 derajat Konoha.</p>
+                    </div>
+                </div>
+
+                <!-- MEDIS & ALKIMIA -->
+                <div id="medis" class="space-y-4">
+                    <h3 class="cinzel text-2xl text-emerald-500 border-l-4 border-emerald-500 pl-4 uppercase">MEDIS & ALKIMIA (LANTAI 51–60)</h3>
+                    <div class="glass-card p-8 space-y-4">
+                        <p><strong>Rumah Sakit Dewa:</strong> Porselen Putih Murni diinfus bubuk mutiara. Ranjang melayang Anti-Gravitasi. Nano-Stitching untuk pengobatan tanpa rasa sakit.</p>
+                        <p><strong>Taman Alkimia (Lantai 54–56):</strong> Ekosistem tertutup dengan Pohon Jofuku. Tanaman dari era Kaguya yang berpendar perak.</p>
+                        <p><strong>Kebangkitan Biologis (Lantai 59–60):</strong> 10 Tabung Inkubasi Berlian berisi Cairan Amniotik Chakra emas untuk penggabungan jiwa 100%.</p>
+                    </div>
+                </div>
+
+                <!-- RISET -->
+                <div id="riset" class="space-y-4">
+                    <h3 class="cinzel text-2xl text-cyan-400 border-l-4 border-cyan-400 pl-4 uppercase">LAB RISET & FARMASI (LANTAI 61–70)</h3>
+                    <div class="glass-card p-8 space-y-4">
+                        <p><strong>Material:</strong> Panel Polimer Berlian Transparan. Meja Riset Emas Putih 24 Karat dengan fitur <em>Floating Surface</em>.</p>
+                        <p><strong>Teknologi:</strong> Pipa distribusi ekstrak tumbuhan yang meliuk-liuk estetis. Mesin Sintesis Baja Rose Gold (kapasitas 10.000 pil/menit).</p>
+                    </div>
+                </div>
+
+                <!-- LOGISTIK -->
+                <div id="logistik" class="space-y-4">
+                    <h3 class="cinzel text-2xl text-blue-600 border-l-4 border-blue-600 pl-4 uppercase">LOGISTIK & HUNIAN ELITE (LANTAI 71–80)</h3>
+                    <div class="glass-card p-8 space-y-4">
+                        <p><strong>Gudang Chakra (Lantai 71–73):</strong> Ribuan tabung Kristal Polimer 10 meter berisi chakra biru elektrik. Transmisi nirkabel ke seluruh desa.</p>
+                        <p><strong>Gudang Makanan Abadi:</strong> Peti Kaca Vakum Kristal berisi daging hewan anomali dan sayuran langka. Aroma vanila dan mint segar.</p>
+                        <p><strong>Hunian Elite (Jenderal):</strong> Tempat tidur Levitasi Magnetik, bak berendam Batu Giok Hijau, dan Butler Robotik elegan.</p>
+                    </div>
+                </div>
+
+                <!-- FASILITAS BINTANG 100 -->
+                <div id="fasilitas" class="space-y-4">
+                    <h3 class="cinzel text-2xl text-indigo-400 border-l-4 border-indigo-400 pl-4 uppercase">FASILITAS BINTANG 100 (LANTAI 81–90)</h3>
+                    <div class="glass-card p-8 space-y-4">
+                        <p><strong>Oasis Spiritual:</strong> Kolam Kristal Aquamarine raksasa dengan sistem Auto-Diagnosis medis.</p>
+                        <p><strong>Kafetaria Dewa (Lantai 85):</strong> Meja Jati Emas 20 meter. Mesin ramen otomatis "Temporal Speed" untuk Naruto (500 mangkok tanpa jeda).</p>
+                        <p><strong>Hotel Zenith:</strong> Suite hotel seluas setengah lantai dengan fitur "Hujan Cahaya" dan dinding layar 360 derajat.</p>
+                    </div>
+                </div>
+
+                <!-- HEROES -->
+                <div id="heroes" class="space-y-4">
+                    <h3 class="cinzel text-2xl text-orange-500 border-l-4 border-orange-500 pl-4 uppercase">THE HEROES' SANCTUARY (LANTAI 91–94)</h3>
+                    <div class="glass-card p-8 space-y-6">
+                        <div class="border-l-2 border-orange-500 pl-4">
+                            <h4 class="font-bold">Lantai 91: Suite Tim 7 & Legenda</h4>
+                            <p class="text-sm">Kamar Naruto (Emas/Oranye), Sasuke (Obsidian/Ungu), Sakura (Kristal Pink), dan Kakashi (Jati Hitam/Privasi Mutlak).</p>
+                        </div>
+                        <div class="border-l-2 border-orange-500 pl-4">
+                            <h4 class="font-bold">Teknologi Kamar Mandi Dewa</h4>
+                            <p class="text-sm">Bak Marmer Merah dengan filtrasi Nano-Healing (sembuh instan dalam 5 menit).</p>
+                        </div>
+                        <p><strong>Jendela Anti-Dimensi:</strong> Perisai Ruang-Waktu yang membelokkan serangan ke dimensi hampa.</p>
+                    </div>
+                </div>
+
+                <!-- REBIRTH -->
+                <div id="rebirth" class="glass-card p-8 border-2 border-gold/50 bg-white/5 text-center">
+                    <h3 class="cinzel text-3xl text-gold mb-4">LANTAI 95: THE HALL OF ETERNAL REBIRTH</h3>
+                    <p class="mb-4"><strong>Arsitektur Suci:</strong> Dinding Kuarsa Putih memancarkan aura murni. Replika Rinne-Sharingan kristal di langit-langit.</p>
+                    <p class="mb-4"><strong>Altar Kebangkitan:</strong> 10 pilar Emas Putih mengelilingi kolam Cairan Amniotik Chakra.</p>
+                    <p><strong>Atmosfer:</strong> Kabut harum bunga teratai surga. Teknologi penyeimbang Hagoromo untuk kebangkitan manusia merdeka.</p>
+                </div>
+
+                <!-- LEGENDS -->
+                <div id="legends" class="space-y-6">
+                    <h3 class="cinzel text-2xl text-gold border-l-4 border-gold pl-4 uppercase">THE LEGEND SUITES (LANTAI 96-98)</h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="glass-card p-6">
+                            <h4 class="text-gold font-bold mb-2">Minato & Kushina (Lantai 97)</h4>
+                            <p class="text-xs mb-2 italic">"Waaaaah! Minato, lihat! Bunga-bunganya cantik sekali ya-ttebane!"</p>
+                            <p class="text-sm">Marmer Citrine Transparan, Taman Bunga Matahari Abadi, dan Teleportation Pad internal.</p>
+                        </div>
+                        <div class="glass-card p-6">
+                            <h4 class="text-gold font-bold mb-2">Fugaku & Mikoto (Lantai 98)</h4>
+                            <p class="text-xs mb-2 italic">"Desain yang sangat berkelas... Alid, kau benar-benar mengerti arti kehormatan Uchiha."</p>
+                            <p class="text-sm">Kayu Jati Hitam (Ebony), Area Tatami Serat Karbon, dan sistem Auto-Dress.</p>
+                        </div>
+                        <div class="glass-card p-6">
+                            <h4 class="text-gold font-bold mb-2">Obito & Rin (Lantai 96)</h4>
+                            <p class="text-xs mb-2 italic">"Rin... lihat. Tidak ada lagi dimensi hampa. Kita benar-benar berada di atas dunia."</p>
+                            <p class="text-sm">Konsep Open Sky dengan Dinding Gravitasi Transparan dan Teleskop Kosmik.</p>
+                        </div>
+                        <div class="glass-card p-6">
+                            <h4 class="text-gold font-bold mb-2">Hashirama & Mito (Lantai 98)</h4>
+                            <p class="text-xs mb-2 italic">"WAAAAH! Madara, lihat! Ada air terjun di dalam kamar!"</p>
+                            <p class="text-sm">Akar Pohon Dewa, Air Terjun Cairan Nutrisi (Senyap), dan sistem Mokuton Interaction.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card p-6">
+                        <h4 class="text-gold font-bold mb-4 uppercase">Sektor Lajang (Elite Suites)</h4>
+                        <ul class="text-sm space-y-2">
+                            <li><strong>Tobirama:</strong> The Hydrology Lab. Akuarium raksasa samudera dalam. Terminal Server Akasik.</li>
+                            <li><strong>Jiraiya:</strong> The Sannin’s Inspiration. Onsen pribadi menghadap distrik hiburan. Pena bulu otomatis.</li>
+                            <li><strong>Itachi & Shisui:</strong> The Raven’s Silence. Minimalis Mewah (Abu-abu/Merah Tua). Genjutsu Dampener.</li>
+                            <li><strong>Hiruzen:</strong> The Professor’s Study. Rak buku jati purba. Bola kristal terintegrasi AI MU.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- ROYAL FAMILY -->
+                <div id="royal" class="space-y-4">
+                    <h3 class="cinzel text-2xl text-purple-400 border-l-4 border-purple-400 pl-4 uppercase">THE ROYAL FAMILY CORE (LANTAI 99)</h3>
+                    <div class="glass-card p-8 space-y-6">
+                        <div>
+                            <h4 class="text-purple-400 font-bold">Madara & Naori: The Memory Crystal Suite</h4>
+                            <p class="text-sm">Dinding Kristal Memori (resolusi 8K) yang menampilkan masa lalu melalui pikiran. Aura Stabilizer untuk menenangkan chakra Madara.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-purple-400 font-bold">Hagoromo: The Void Meditation Chamber</h4>
+                            <p class="text-sm">Platform batu giok terapung di atas kolam chakra biru. Sinkronisasi pikiran dengan AI MU untuk memantau aliran chakra dunia.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PENTHOUSE -->
+                <div id="penthouse" class="glass-card p-10 border-4 border-gold bg-gradient-to-t from-gold/10 to-transparent">
+                    <h3 class="cinzel text-4xl text-gold mb-6 text-center">LANTAI 100: THE SOVEREIGN PENTHOUSE</h3>
+                    <p class="text-xl text-center text-chakra-blue mb-8 tracking-widest uppercase">Kediaman Alid & Tenten</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                        <div class="space-y-4">
+                            <p><strong>Keindahan Puncak:</strong> Dinding Berlian Transparan 360 derajat. Lantai Emas Cair Terkompresi yang menciptakan riak cahaya di setiap langkah.</p>
+                            <p><strong>Zero-G Bed:</strong> Tempat tidur melayang tanpa gravitasi untuk kenyamanan tidur di atas awan.</p>
+                            <p><strong>The Horizon Pool:</strong> Kolam air panas yang seolah tumpah langsung ke langit Konoha.</p>
+                        </div>
+                        <div class="space-y-4">
+                            <p><strong>The Sovereign Chair:</strong> Singgasana Inti Meteorit Hitam yang terhubung langsung dengan sistem syaraf gedung.</p>
+                            <p><strong>Omni-Vision:</strong> Kendali mutlak atas infrastruktur dunia (cuaca, listrik, gravitasi) melalui Chip AI.</p>
+                            <div class="p-4 bg-purple-900/20 border border-purple-500/50 rounded-lg">
+                                <h5 class="text-purple-400 font-bold mb-2">Pedestal Gravitasi: Kurotsuki</h5>
+                                <p class="text-xs">Pilar obsidian melayang yang menyerap sisa "dahaga" pedang dan mengisi ulang energinya dari inti chakra mansion. The Silent Guard.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-24 py-12 border-t border-gold/20 text-center bg-black">
+        <div class="cinzel text-gold text-2xl mb-2">ALID MU</div>
+        <p class="text-gray-500 text-sm tracking-widest uppercase">Mansion Uchiha &copy; Puncak Kejayaan Era Shinobi Baru</p>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="floating-button">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+</body>
+</html>
